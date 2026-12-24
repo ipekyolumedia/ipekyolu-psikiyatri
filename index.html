@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İpekyolu Psikiyatri | Örnek klinik sitesi</title>
+<meta name="description" content="Yetişkin, çocuk ve ergen, çift ve aile görüşmeleri. İpekyolu Media tarafından hazırlanan örnek psikiyatri kliniği sitesi.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F3F8FA">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://d2ol7oe51mr4n9.cloudfront.net">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#rehber">İçeriğe geç</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#ust" aria-label="İpekyolu Psikiyatri ana sayfa"><img src="assets/logo.svg" alt="" width="34" height="34"><span>İpekyolu Psikiyatri</span></a>
+  <nav id="menu" aria-label="Ana menü">
+    <a href="#rehber">Nereden başlamalı</a><a href="#hizmetler">Hizmetler</a><a href="#ekip">Ekibimiz</a><a href="#iletisim">İletişim</a>
+  </nav>
+  <a class="btn small" data-wa="Merhaba, randevu talep etmek istiyorum.">Randevu al</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+
+<main id="ust">
+<section class="hero" id="hero">
+  <div class="view" role="img" aria-label="Geniş bir pencereden sabah ışığında sakin göl manzarası"></div>
+  <div class="curtain l" aria-hidden="true"></div><div class="curtain r" aria-hidden="true"></div>
+  <div class="hero-in">
+    <h1>Perdeyi biraz aralayalım.</h1>
+    <p>Yetişkinler, çocuklar ve aileler için sakin, gizliliğe özen gösteren bir psikiyatri kliniği.</p>
+    <div class="row"><a class="btn" data-wa="Merhaba, randevu talep etmek istiyorum.">Randevu talep et</a><a class="btn ghost" href="#ekip">Ekibimizle tanışın</a></div>
+  </div>
+  <label class="pull"><span>Perdeyi sürükleyin</span><input id="pull" type="range" min="0" max="100" value="8" aria-label="Perde açıklığı"></label>
+</section>
+
+<section class="wrap guide" id="rehber">
+  <div>
+    <h2>Nereden başlayacağınızı bilmek zorunda değilsiniz.</h2>
+    <p class="lead">İki seçim yapın, size uygun ilk görüşmeyi gösterelim. Bu bir test ya da tanı aracı değildir.</p>
+    <fieldset><legend>Görüşme kimin için?</legend><div class="chips" id="who"></div></fieldset>
+    <fieldset><legend>Nasıl görüşmek istersiniz?</legend><div class="chips" id="how"></div></fieldset>
+  </div>
+  <aside class="result" aria-live="polite">
+    <h3 id="rT"></h3><p id="rP"></p>
+    <dl><div><dt>Kiminle</dt><dd id="rD"></dd></div><div><dt>Görüşme</dt><dd id="rH"></dd></div></dl>
+    <a class="btn light" id="rB">WhatsApp'tan randevu iste</a>
+    <small>Mesajda yalnızca görüşme türü yazar. Sağlık bilginizi mesajla paylaşmanız gerekmez.</small>
+  </aside>
+</section>
+
+<section class="services" id="hizmetler">
+  <div class="wrap sgrid">
+    <div class="photo room" id="sPhoto" role="img" aria-label="Klinikten bir oda"></div>
+    <div><h2>Hizmetlerimiz</h2><div id="acc"></div></div>
+  </div>
+</section>
+
+<section class="team" id="ekip">
+  <div class="wrap thead"><div><h2>Ekibimiz</h2><p class="lead">Kaydırın, tanımak istediğiniz uzmana dokunun.</p></div>
+    <div class="arrows"><button id="prev" aria-label="Önceki uzman">←</button><button id="next" aria-label="Sonraki uzman">→</button></div></div>
+  <div class="track" id="track" tabindex="0" role="group" aria-label="Uzman kartları, yatay kaydırılabilir"></div>
+</section>
+
+<section class="wrap breath">
+  <div class="orb-w"><button class="orb" id="orb" aria-describedby="bInfo"><span id="orbT">Başlat</span></button></div>
+  <div><h2>Bir dakikanız varsa, birlikte nefes alalım.</h2><p class="lead" id="bInfo">Daireye dokunun. Büyürken dört saniye nefes alın, küçülürken altı saniye verin. Başınız dönerse bırakın ve normal nefesinize dönün.</p><p id="bC" class="count" aria-live="polite"></p></div>
+</section>
+
+<section class="contact" id="iletisim">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Kapımız açık.</h2>
+      <p class="addr">Cevizlidere Mah. Mevlana Blv. No: 221 Kapı: 109<br>Çankaya / Ankara</p>
+      <p>Hafta içi 09.00 – 19.00<br>Cumartesi 10.00 – 16.00</p>
+      <div class="row"><a class="btn light" data-wa="Merhaba, bilgi almak istiyorum.">WhatsApp'tan yazın</a><a class="btn line" data-map>Yol tarifi al</a><a class="btn line" data-ig>Instagram</a></div>
+      <p class="sos"><strong>Acil bir durumdaysanız</strong> ya da kendinize zarar vermekten endişe ediyorsanız randevu beklemeyin: <a href="tel:112">112'yi arayın</a> veya en yakın acil servise gidin.</p>
+    </div>
+    <div class="photo room" style="--i:3" role="img" aria-label="Huş ağaçlı klinik iç bahçesi"></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><p>Bu site İpekyolu Media tarafından hazırlanmış bir örnektir. Klinik, uzman profilleri ve çalışma saatleri temsilîdir; görseller yapay zekâ ile üretilmiştir.</p><a href="https://www.ipekyolumedia.com" target="_blank" rel="noopener">By İpekyolu Media</a></footer>
+
+<div class="dock" aria-label="Hızlı iletişim">
+  <a data-wa="Merhaba, bilgi almak istiyorum." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.2c.3-.6 1-.6 1.2 0l.6 1.3-.7 1c.6 1.300 1.600 2.200 2.900 2.800l1-.8 1.400.7c.5.3.5.9 0 1.300-1.300 1.200-3.300.6-4.900-.9-1.500-1.500-2.200-3.700-1.500-5.400Z" fill="currentColor" stroke="none"/></svg></a>
+  <a data-ig aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.500"/><circle cx="12" cy="12" r="3.600"/><circle cx="16.600" cy="7.400" r=".6" fill="currentColor"/></svg></a>
+  <a data-map aria-label="Konum"><svg viewBox="0 0 24 24"><path d="M12 21s-6.500-5.800-6.500-11a6.500 6.500 0 0 1 13 0c0 5.200-6.500 11-6.500 11Z"/><circle cx="12" cy="10" r="2.400"/></svg></a>
+</div>
+
+<dialog id="dlg" aria-labelledby="dN"><div class="face" id="dF"></div><div class="dbody"><button class="x" id="dX" aria-label="Kapat">×</button><p class="role" id="dR"></p><h3 id="dN"></h3><p id="dB"></p><ul id="dL"></ul><a class="btn" id="dW">Bu uzmandan randevu iste</a><small>Örnek profil</small></div></dialog>
+<script src="assets/site.js"></script>
+</body>
+</html>
